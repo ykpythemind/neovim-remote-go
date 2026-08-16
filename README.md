@@ -1,3 +1,5 @@
+
+
 # neovim-remote-go
 
 alternative to https://github.com/mhinz/neovim-remote
@@ -15,6 +17,8 @@ $ go install github.com/ykpythemind/neovim-remote-go/cmd/neovim-remote
 ```
 neovim-remote --remote-wait go.mod
 ```
+
+`--remote-wait` blocks until the opened buffer is deleted.
 
 ### Use neovim-remote as git editor.
 
